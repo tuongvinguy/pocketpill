@@ -50,14 +50,14 @@ header[data-testid="stHeader"], #MainMenu, footer { display: none !important; }
   background-size: 22px 22px;
   border: 3px solid var(--brown-l); border-radius: 24px;
   box-shadow: 0 0 0 6px #fff, 0 0 0 9px var(--pink), 12px 14px 0 9px rgba(107,69,50,.15);
-  overflow: hidden;
+  overflow: hidden; flex-shrink: 0;
 }
 
 html, body, .stApp, p, li, label, td, th, input, textarea, .stMarkdown, [data-testid="stWidgetLabel"] {
   font-family: "Mali", cursive; color: var(--brown);
 }
 h1, h2, h3, h4, h5 { font-family: "Fredoka", sans-serif !important; color: var(--brown) !important; letter-spacing: .3px; }
-h1 a, h2 a, h3 a { display: none !important; }
+[data-testid="stHeaderActionElements"], h1 a, h2 a, h3 a, h4 a { display: none !important; }
 
 /* title bar + address bar */
 .sx-titlebar {
